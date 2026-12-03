@@ -1,6 +1,6 @@
 {
   "timestamp": "",
-  "fetchedAt": "2026-12-03T16:19:28.189Z",
+  "fetchedAt": "2026-12-03T17:40:56.410Z",
   "baselineDate": "2026-02-27",
   "commodities": {},
   "histories": {},
@@ -8,9 +8,9 @@
     {
       "ticker": "WTI",
       "name": "WTI Crude",
-      "price": 85.15,
-      "change": -1.84,
-      "pct": -2.12,
+      "price": 85.27,
+      "change": -1.72,
+      "pct": -1.98,
       "source": "yahoo-futures",
       "symbol": "CL=F",
       "seriesId": "PET.RWTC.D"
@@ -18,9 +18,9 @@
     {
       "ticker": "BRENT",
       "name": "Brent Crude",
-      "price": 90.78,
-      "change": -1.88,
-      "pct": -2.03,
+      "price": 90.9,
+      "change": -1.76,
+      "pct": -1.9,
       "source": "yahoo-futures",
       "symbol": "BZ=F",
       "seriesId": "PET.RBRTE.D"
@@ -28,9 +28,9 @@
     {
       "ticker": "HH",
       "name": "Henry Hub NG",
-      "price": 3.553,
-      "change": 0.001,
-      "pct": 0.03,
+      "price": 3.619,
+      "change": 0.067,
+      "pct": 1.89,
       "source": "yahoo-futures",
       "symbol": "NG=F",
       "seriesId": "NG.RNGWHHD.D"
@@ -38,9 +38,9 @@
     {
       "ticker": "RBOB",
       "name": "RBOB Gasoline",
-      "price": 2.5344,
-      "change": -0.04,
-      "pct": -1.57,
+      "price": 2.5294,
+      "change": -0.046,
+      "pct": -1.77,
       "source": "yahoo-futures",
       "symbol": "RB=F",
       "seriesId": "PET.EER_EPMRU_PF4_RGC_DPG.D"
@@ -48,9 +48,9 @@
     {
       "ticker": "ULSD",
       "name": "ULSD Diesel",
-      "price": 3.6386,
-      "change": -0.125,
-      "pct": -3.31,
+      "price": 3.6154,
+      "change": -0.148,
+      "pct": -3.93,
       "source": "yahoo-futures",
       "symbol": "HO=F",
       "seriesId": "PET.EER_EPD2DXL0_PF4_RGC_DPG.D"
