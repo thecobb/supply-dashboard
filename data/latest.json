@@ -1,6 +1,6 @@
 {
   "timestamp": "2026-11-27",
-  "fetchedAt": "2026-12-05T00:36:54.691Z",
+  "fetchedAt": "2026-12-05T06:53:48.371Z",
   "baselineDate": "2026-02-27",
   "commodities": {
     "crude_excl_spr": {
@@ -1342,9 +1342,9 @@
     {
       "ticker": "WTI",
       "name": "WTI Crude",
-      "price": 83.07,
-      "change": -1.29,
-      "pct": -1.53,
+      "price": 83.15,
+      "change": -1.21,
+      "pct": -1.43,
       "source": "yahoo-futures",
       "symbol": "CL=F",
       "seriesId": "PET.RWTC.D"
@@ -1352,9 +1352,9 @@
     {
       "ticker": "BRENT",
       "name": "Brent Crude",
-      "price": 91.44,
-      "change": -1.5,
-      "pct": -1.61,
+      "price": 91.63,
+      "change": -1.31,
+      "pct": -1.41,
       "source": "yahoo-futures",
       "symbol": "BZ=F",
       "seriesId": "PET.RBRTE.D"
@@ -1362,9 +1362,9 @@
     {
       "ticker": "HH",
       "name": "Henry Hub NG",
-      "price": 3.553,
-      "change": -0.106,
-      "pct": -2.9,
+      "price": 3.584,
+      "change": -0.075,
+      "pct": -2.05,
       "source": "yahoo-futures",
       "symbol": "NG=F",
       "seriesId": "NG.RNGWHHD.D"
@@ -1372,9 +1372,9 @@
     {
       "ticker": "RBOB",
       "name": "RBOB Gasoline",
-      "price": 2.4588,
-      "change": -0.054,
-      "pct": -2.15,
+      "price": 2.4644,
+      "change": -0.048,
+      "pct": -1.93,
       "source": "yahoo-futures",
       "symbol": "RB=F",
       "seriesId": "PET.EER_EPMRU_PF4_RGC_DPG.D"
@@ -1382,9 +1382,9 @@
     {
       "ticker": "ULSD",
       "name": "ULSD Diesel",
-      "price": 3.456,
-      "change": -0.134,
-      "pct": -3.74,
+      "price": 3.46,
+      "change": -0.13,
+      "pct": -3.62,
       "source": "yahoo-futures",
       "symbol": "HO=F",
       "seriesId": "PET.EER_EPD2DXL0_PF4_RGC_DPG.D"
@@ -1392,9 +1392,9 @@
     {
       "ticker": "PROPN",
       "name": "Propane",
-      "price": 0.995,
-      "change": 0.007,
-      "pct": 0.69,
+      "price": 0.96181,
+      "change": -0.026,
+      "pct": -2.67,
       "source": "yahoo-futures",
       "symbol": "B0=F",
       "seriesId": "PET.EER_EPLLPA_PF4_RGC_DPG.D"
